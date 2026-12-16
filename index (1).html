@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weather</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c2b5a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Weather">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIldlYXRoZXIiLCAic2hvcnRfbmFtZSI6ICJXZWF0aGVyIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMxYzJiNWEiLCAidGhlbWVfY29sb3IiOiAiIzFjMmI1YSIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQUlBQUFEZHZ2dFFBQUFFWjBsRVFWUjRuTzNkelczYlFCUkZZVHBJTjE3WVRhUUdid3lrRW1lUlRneG5reHJjaERidUp3c0JUQnpxaCtMbHpMdnZ6Zm1XaGlNT1p3NkhsQXdoZHc4dmJ4T3cxWmZvQVNBM0FvS0VnQ0FoSUVnSUNCSUNnb1NBSUNFZ1NBZ0lFZ0tDaElBZ0lTQklDQWdTQW9LRWdDQWhJRWdJQ0JJQ2dvU0FJQ0VnU0FnSUVnS0NoSUFnSVNCSUNBZ1NBb0tFZ0NBaElFZ0lDQklDZ29TQUlDRWdTQWdJRWdLQ2hJQWdJU0JJQ0FpU3I5RUQ4SEo0ZXIvNk80Ky92M1VZU1JhakI3U21tTXYvWlBDZUJnMW9RemRYWDJyTWtvWUxhTWQwVHI3eWFCa05GRkM3ZEpaSEdTZWpJUUxxazg3eWlDTmtWUDl0ZlA5NkhBN2RUZVVkeUdIOXltOUZaWGNnaDNwbVZvUFpWODJBREJmTWNFaTdLQmlRN1ZMWkRreFJMU0R6UlRJZjNnYWxBa3F4UENrR3VWNmRnQkl0VEtLaFhsVWtvSFJMa203QTUxUUlLT2xpSkIzMmY5SUhsSG9aVWcvK0tIMUFpSlU3b0FKWGNQWlRTQnhROXFtZnBUNlJ4QUhCUWRhQVVsKzFTM2xQSjJ0QU1KRXlvTHpYNndWSlR5cGxRUENSTDZDa1Yrb2FHVTh0WDBDd1FrQ1FKQXNvNHlaL2szUW5tQ3dndUNFZ1NBZ0lFZ0tDSk5NM1UzczhZTjYvWHYrZGorOU5oM0I0ZWsvMFRkWk1BYld5SnBwenY5ODRKbjhEQjNSck41ZGZaTlNTaGd4b2wzUk92dVo0R1EwV1VJdDBscTgvVWtiREJOUTZuZVd4eHNob2pMZnhQZXVKUFdoM0F3UVV1SkFETkZUNkZ1YXdmdFZ2WjNWM0lJZDZabGFEMlZYUmdBd1h6SEJJZTZnWWtPMVMyUTVNa0NtZ1ZYOGhNbCtrRmNOTDlJZXdLVmRBTUZRcklQUHQ1eWpGSUZjckZGQ2loVWswMUd1cUJKUnVTZElOK0F6ckR4SVBQNThYUC92OGszSWYwT1Y2Z3A0OEF6clZ6Um1wcitQNzF3SVhnRkZBTjNRREd4WUJqWnZPNTAwbzNmMXJjbmlJSHJlZUVpSjNJTktacHIrYlVNYnRaNXFtdTRlWHQ1QURVODhGano5K1JROWhyWmlBcUdjOTg1Z0NBcUtlRFd3ejZoMFE5U2dNTStvYUVQWHN3aXFqZm0vanFXY3ZWak1aL3prUU52QnBxRk5BUGlkY2hzbVU5Z2pJNUZUcmNaaFlibUc1aFRmVVBLRHdNeXd2ZG9iWmdTb0liSWlBSUdrYkVQZXZicUttbWgwSUVnS3FJMlFUYWhnUTk2OFJzQU9WMHYraUpTQklDQWdTQW9LRWdLcnAvQmhFUUpBUUVDUUVCQWtCUVVKQWtEUU15T3JiSjJpRUhRZ1NBb0trYlVEY3hmcnJQT2ZzUUpBUUVDVE5BK0l1VmhzN1VDbjlMOWNlQWJFSkZkWnBCNktoRGtJbW1Wc1lKUDBDWWhOcUttcDZ1KzVBTkZSUDcxc1lEYlVRT0tzQnowQTB0Sy9ZK1l4NWlLYWh2WVRQWk5pN3NQQXpMOEJoRHNQK3I0d1pYNkhmeHFHZXllRnpJSk9KeU1WbjB1SjNvQmxiMFVvKzlVeFdBYzBvNlJ5cmRJNGNBNXBSMHN3d25TUHJnT3JaY0VuWXBuTkVRR0V1eEdRZXpiOElDSkw0dC9GSWpZQWdJU0JJQ0FnU0FvS0VnQ0FoSUVnSUNCSUNnb1NBSUNFZ1NBZ0lFZ0tDaElBZ0lTQklDQWdTQW9LRWdDQWhJRWdJQ0JJQ2dvU0FJQ0VnU0FnSUVnS0NoSUFnSVNCSUNBZ1NBb0tFZ0NBaElFZ0lDQklDZ29TQUlDRWdTQWdJRWdLQ2hJQWdJU0JJQ0FnU0FvS0VnQ0FoSUVnSUNCSUNnb1NBSVBrRHhUWUdpRTZtVFdnQUFBQUFTVVZPUks1Q1lJST0iLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFNb2tsRVFWUjRuTzNkeTVHVVJ4cUcwV0lDYjdRQUoyVERiSWlRSldpQkp3cTBrUTNqQkJ2NU00c21tcjdVNWIvay9UMW5qVkJSbWZrOWYxYTF4SWRQWDc5ZkFNanpuOTR2QUlBK0JBQWdsQUFBaEJJQWdGQUNBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSUpRQUFvUVFBSUpRQUFJUVNBSUJRQWdBUVNnQUFRZ2tBUUNnQkFBZ2xBQUNoQkFBZ2xBQUFoQklBZ0ZBQ0FCQktBQUJDQ1FCQUtBRUFDQ1VBQUtFRUFDQ1VBQUNFRWdDQVVBSUFFRW9BQUVJSkFFQW9BUUFJSlFBQW9RUUFJSlFBQUlRU0FJQlFBZ0FRU2dBQVFna0FRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhCSUFnRkFDQUJCS0FBQkNDUUJBS0FFQUNDVUFBS0VFQUNDVUFBQ0VFZ0NBVUFJQUVFb0FBRUlKQUVBb0FRQUlKUUFBb1FRQUlKUUFBSVFTQUlCUUFnQVFTZ0FBUWdrQVFDZ0JBQWdsQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSUpRQUFvUVFBSUpRQUFJUVNBSUJRQWdBUVNnQUFRZ2tBUUNnQkFBZ2xBQUNoQkFBZ2xBQUFoQklBZ0ZBQ0FCRHFZKzhYQUhYOStPLy9Edit6bi8vNXZlQXJnZEVJQU9zNE0rdTMvNGFxd0RJRWdJa1ZuL2dIL3FWNndMd0VnSmwwbWZqMzZRSHpFZ0FtTU9EY3YrWDVwU29CNHhNQXhqWFIzSDlQQ1JpZkFEQ2NxZWYrZTByQXNBU0FnU3cyK3Q5NCt0UEpBT01RQVBwYmUrNi80VUxBT0FTQW5xSkcveHN1QkhRbkFQU1JQUHBma2dFNkVnQmFNL3Jma3dHNkVBRGFNZnJ2a3dFYUV3QmFNUHEza3dHYUVRRHFNdnFQa1FFYThQY0JVSkhwZjVJM2tLcmNBS2pDNUNyRlZZQjYzQUFvei9RdnpsdEtEVzRBbEdSTzFlTXFRSEZ1QUJSaitqZmdUYVlnQWFBTWc2a1pieldsK0FpSXM4eWo5bndjUkJGdUFKeGkrbmZremVja0FlQTRBNmc3UzhBWkFzQkJSczhnTEFTSCtRNkEzVXljMGZoS2dHUGNBTmpIOUIrV3BXRXZBV0FISTJad0ZvaGRCSUN0REpjcFdDYTJFd0EyTVZZbVlySFlTQUI0ekVDWmppVmpDd0hnQWFOa1VoYU9od1NBZXd5UnFWays3aE1BYmpJK0ZtQVJ1VU1BdU03Z1dJYWw1QllCNEFvall6RVdsS3NFQUNDVUFQQ1dwOFVsV1ZiZUV3QmVNU1lXWm5GNVF3RDR4WUJZbmlYbUpRSGdKNk1oaElYbW1RQUFoQklBTGhkUGhXRXNOMDhFQU9NZ2tVWG5JZ0FZQkxFc1BRSUFFRW9Bb25rR0RHY0RoQk9BWEE0L0Y5c2dtd0FBaEJLQVVKNzdlR1l6eEJLQVJBNDhiOWdTbVFRQUlKUUF4UEdzeDFVMlJpQUJBQWdsQUZrODVYR0g3WkZHQUFCQ0NVQVF6M2M4WkpORUVRQ0FVQUtRd3BNZEc5a3FPUVFBSUpRQVJQQk14eTQyVEFnQkFBZ2xBT3Z6Tk1jQnRrMENBUUFJSlFBQW9RUmdjUzd5SEdiekxFOEFBRUlKd01vOHdYR1NMYlEyQVFBSUpRQUFvUVJnV1M3dkZHRWpMVXdBQUVJSkFFQW9BVmlUYXpzRjJVNnJFZ0NBVUFJQUVFb0FGdVRDVG5FMjFaSUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQVZ1UExPaXF4dGRZakFBQ2hCQUFnbEFBQWhCSUFnRkFDc0JSZjAxR1ZEYmFZajcxZkFGVDIyMS9ILzlsLy95ajNPbUE0QXNCQ3pzejY3YitoS3JBS0FXQnl4WWYrcm4rakdEQXpBV0JDN1lmK0xXTEF6QVNBU1l3ejlHOFJBMllqQUF4di9OSC8zdE5ybGdIRzl1SFQxKys5WHdObHJQWWplalBPL1Z2V0tzSG5mMzd2L1JJb3d3MkF3YXcwOTU4OS82SFdLZ0d6RXdDR3NlVG9mOE5IUTR4RUFCaEF3dWgvU1FZWWd3RFFWZHJvZjBrRzZFMEE2Q1I1OUw4a0EvUWpBRFJuOUw4bkEvVGcvd1pLVzZiL0hkNGMybklEb0JYVGJRdFhBUnB5QTZBSjAzOFhieGROdUFGUW1WbDJqS3NBOWJrQlVKUHBmNUkza0pyY0FLakQ1Q3JGVllCcTNBQ293UFF2emx0S0JRSkFhVVpWSmQ1WVNoTUFpaktrcXZMMlVwVHZBQ2pFYkdyRFZ3S1U0d1pBQ2FaL1k5NXdTaEFBVGpPTXV2QzJjNW9BY0k0eDFKRTNuM01FWUIwZC9xWldBNmk3NWt2Z0x3UmVpUUJ3bE9rL0NBdkJVUUxBSVliT1VDd0hod2dBK3hrM0E3SW83Q2NBN0dUUURNdlNzSk1Bc0ljUk16Z0x4QjRDd0dhR3l4UXNFNXNKd0ZMOGlCNVYyV0NMRVFDMjhWdzVFWXZGTmdMQUJnYktkQ3daR3dnQWp4Z2xrN0p3UENJQTNHV0lUTTN5Y1pjQXJNYlhkRlJpYTYxSEFMak44K01DTENLM0NRQTNHQnpMc0pUY0lBQUFvUVNBYXp3ekxzYUNjbzBBTE9qc2wzV0d4WkxPTGF0dmdKY2tBQUNoQklEWFBQNHZ6T0x5MnNmZUw0RGRmbno3c3VGWHZmNDEvLzZ4NmJjMklKYjMyMTliTjhNTFB2OVpsUUNNYnR1NGYrVDlaTjgvQllERkNNQ0l5Z3o5KzE0bTRTa0dIdjlESExvRXNDUUJHRVdMb1grTDBjOXRQdjlabUFCMDFuUHVFOHNsZ012bElnQWRHZjFBWHdMUWdkRlBmOXN1QVQ3L1dac0F0R1B1QTBNUmdCYU1ma2IwNkJMZzhYOTUva3ZnNmt4L1lFeHVBQlVaL1l6T2p3TmxFNEFxakg1bTUvT2ZCRDRDS3MvMEI2YmdCbENTMGM5OHJuMEs1UEUvaEJ0QU1hWS9NSmNQbjc1KzcvMGFWbUQ2czd6UGYvN2QreVZRbUFDY1pmUVRTeEptSndDbm1QN3dSQXhtSkFESG1mN3duaEpNUkFBT012M2hQaVVZbndBY1lmckRSakl3TWdIWXpmU0hBNVJnUUFLd2ora1BaOGpBVVB5SFlEdVkvbkNTUXpRVU40Q3RiRndveUZWZ0JBS3dpZWtQTmNoQVh6NENlc3owaDBvY3JyNEVBT2pweDdjdk10Q0xBRHhnYTBJRERsb1hBbkNQVFFuTk9HN3QrUkw0SnRzUnV2RE5jRE51QU1CWVBIczFJd0RYMllMUWtRUFloZ0JjWWZOQmQ0NWhBd0lBREVvRGFoT0F0K3c1R0lmeldKVUFBRVBUZ0hvRTRCVmJEUWJrWUZZaUFML1laREFzeDdNR0FRQUlKUUEvZWI2QXdUbWt4UWtBTUEwTktFc0FMaGU3Q3ViaHRCWWtBTUJrTktBVUFRQUlKUUNlSm1BK2ptMFJBZ0JNU1FQT1N3K0FQUVRFU2c4QU1DOFBjQ2NKQUVDbzZBQjRmSURaT2NWblJBY0FJSmtBQUhOekNUZ3NOd0EyRFJBdU53REFNanpQSFNNQUFLRUVBRmlCUzhBQm9RR3dWd0JDQXdDc3g0UGRYZ0lBRUVvQUFFSUpBTEFPbndMdElnQUFvUVFBSUZSaUFGd1NZV0VPK0hhSkFRRGdJZ0FBc1FRQUlKUUFBS3Z4TmNCR0FnQVFTZ0FBUWdrQVFDZ0JBQWdsQUFDaEJBQllrQjhFMmtJQUFFSUpBRUFvQVFBSUpRQUFvUVFBSUZSaUFENy8rWGZ2bHdEUVgySUFBTGdJQUVBc0FRQUlKUUFBb1FRQUlKUUFBSVFLRFlDZkJBVUlEUUFBQWdBUVNnQUFRdVVHd05jQXNEQUhmSXZjQUFDRUV3Q0FVTkVCY0VrRWtrVUhBQ0NaQUFDRVNnK0FUNEZnUGM3MVJ1a0JBSWdsQUI0V2dGQUNBQkJLQUlDbHVOTnZKd0NYaXgwRFJCSUFnRkFDOEpOTEFDekFRZDVGQUFCQ0NjQXZuaDJBS0FMd2lnYkF2SnpmdlFRQUlKUUF2T1VoQW1iazVCNGdBQUNoQk9BS2p4SXdGMmYyR0FHNHpuNENsaWNBd053OHJoMG1BRGZaVmNEYUJPQWVEWURCT2FSbkNNQUR0aGV3S2dFQVp1WDU3Q1FCZU13bUE1WWtBSnRvQUl6R3FUeFBBTGF5MjJBY3ptTVJBckNEUFFlc1JBRDIwUURvempFc1JRQjJzL21nSXdld0lBRTR3aGFFTGh5OXNnVGdJQnNSR25Qb2loT0E0MnhIWUdvQ2NJb0dRQnZPV2cwZlBuMzkzdnMxck9ESHR5KzlYd0lzeS9TdnhBMmdEQnNVS25HNDZoR0FZbXhUS002eHFzcEhRT1g1T0FpS01QMXJjd01vejY2Rjg1eWpCdHdBS25JVmdHTk0vellFb0RvWmdGMU0vMllFb0FVTmdDMk0vc1lFb0IwWmdEdE0vL1lFb0FNbGdEZE0veTRFb0JzWmdJdlIzNVVBZENZREpEUDkreEtBVVNnQlVZeitFUWpBaU1TQWhSbjk0eENBMFlrQkt6SDloeUlBODVFRVptVDBEMGdBWUhvalB4T1kreU1UQUZqRWFCa3crc2NuQUxDYXZpVXc5eWNpQUxDc2xpVXc5MmNrQUJDaFJnd00vZGtKQUlUYW13VGpmajBDQUJES1h3a0pFRW9BQUVJSkFFQW9BUUFJSlFBQW9RUUFJSlFBQUlRU0FJQlFBZ0FRU2dBQVFna0FRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhCSUFnRkFDQUJCS0FBQkNDUUJBS0FFQUNDVUFBS0VFQUNDVUFBQ0VFZ0NBVUFJQUVFb0FBRUlKQUVBb0FRQUlKUUFBb1FRQUlKUUFBSVFTQUlCUUFnQVFTZ0FBUWdrQVFDZ0JBQWdsQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSUpRQUFvUVFBSUpRQUFJUVNBSUJRQWdBUVNnQUFRZ2tBUUNnQkFBZ2xBQUNoQkFBZ2xBQUFoQklBZ0ZBQ0FCQktBQUJDQ1FCQUtBRUFDQ1VBQUtFRUFDQ1VBQUNFRWdDQVVBSUFFRW9BQUVJSkFFQW9BUUFJSlFBQW9RUUFJSlFBQUlRU0FJQlFBZ0FRU2dBQVFna0FRQ2dCQUFnbEFBQ2hCQUFnbEFBQWhCSUFnRkFDQUJCS0FBQkNDUUJBS0FFQUNDVUFBS0VFQUNDVUFBQ0VFZ0NBVUFJQUVFb0FBRUlKQUVBb0FRQUlKUUFBb1FRQUlKUUFBSVFTQUlCUUFnQVFTZ0FBUWdrQVFDZ0JBQWdsQUFDaEJBQWdsQUFBaEJJQWdGQUNBQkJLQUFCQ0NRQkFLQUVBQ0NVQUFLRUVBQ0NVQUFDRUVnQ0FVQUlBRUVvQUFFSUpBRUFvQVFBSUpRQUFvUVFBSU5UL0FkWlRwZzBpZTBLVkFBQUFBRWxGVGtTdVFtQ0MiLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyJ9XX0=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEZ0lEQVR4nO3dzW3bQBRFYTpIN17YTaQGbwykEmeRTgxnkxrchDbuJwsBTBzqh+LlzLvvzfmWhiMOZw6HlAwhdw8vbxOw1ZfoASA3AoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAiSr9ED8HJ4er/6O4+/v3UYSRajB7SmmMv/ZPCeBg1oQzdXX2rMkoYLaMd0Tr7yaBkNFFC7dJZHGSejIQLqk87yiCNkVP9tfP96HA7dTeUdyGH9ym9FZXcgh3pmVoPZV82ADBfMcEi7KBiQ7VLZDkxRLSDzRTIf3galAkqxPCkGuV6dgBItTKKhXlUkoHRLkm7A51QIKOliJB32f9IHlHoZUg/+KH1AiJU7oAJXcPZTSBxQ9qmfpT6RxAHBQdaAUl+1S3lPJ2tAMJEyoLzX6wVJTyplQPCRL6CkV+oaGU8tX0CwQkCQJAso4yZ/k3QnmCwguCEgSAgIEgKCJNM3U3s8YN6/Xv+dj+9Nh3B4ek/0TdZMAbWyJppzv984Jn8DB3RrN5dfZNSShgxol3ROvuZ4GQ0WUIt0lq8/UkbDBNQ6neWxxshojLfxPeuJPWh3AwQUuJADNFT6FuawftVvZ3V3IId6ZlaD2VXRgAwXzHBIe6gYkO1S2Q5MkCmgVX8hMl+kFcNL9IewKVdAMFQrIPPt5yjFIFcrFFCihUk01GuqBJRuSdIN+AzrDxIPP58XP/v8k3If0OV6gp48AzrVzRmpr+P71wIXgFFAN3QDGxYBjZvO500o3f1rcniIHreeEiJ3INKZpr+bUMbtZ5qmu4eXt5ADU88Fjz9+RQ9hrZiAqGc985gCAqKeDWwz6h0Q9SgMM+oaEPXswiqjfm/jqWcvVjMZ/zkQNvBpqFNAPidchsmU9gjI5FTrcZhYbmG5hTfUPKDwMywvdobZgSoIbIiAIGkbEPevbqKmmh0IEgKqI2QTahgQ968RsAOV0v+iJSBICAgSAoKEgKrp/BhEQJAQECQEBAkBQUJAkDQMyOrbJ2iEHQgSAoKkbUDcxfrrPOfsQJAQECTNA+IuVhs7UCn9L9ceAbEJFdZpB6KhDkImmVsYJP0CYhNqKmp6u+5ANFRP71sYDbUQOKsBz0A0tK/Y+Yx5iKahvYTPZNi7sPAzL8BhDsP+r4wZX6HfxqGeyeFzIJOJyMVn0uJ3oBlb0Uo+9UxWAc0o6RyrdI4cA5pR0swwnSPrgOrZcEnYpnNEQGEuxGQezb8ICJL4t/FIjYAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAIPkDxTYGiE6mTWgAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEZ0lEQVR4nO3dzW3bQBRFYTpIN17YTaQGbwykEmeRTgxnkxrchDbuJwsBTBzqh+LlzLvvzfmWhiMOZw6HlAwhdw8vbxOw1ZfoASA3AoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAiSr9ED8HJ4er/6O4+/v3UYSRajB7SmmMv/ZPCeBg1oQzdXX2rMkoYLaMd0Tr7yaBkNFFC7dJZHGSejIQLqk87yiCNkVP9tfP96HA7dTeUdyGH9ym9FZXcgh3pmVoPZV82ADBfMcEi7KBiQ7VLZDkxRLSDzRTIf3galAkqxPCkGuV6dgBItTKKhXlUkoHRLkm7A51QIKOliJB32f9IHlHoZUg/+KH1AiJU7oAJXcPZTSBxQ9qmfpT6RxAHBQdaAUl+1S3lPJ2tAMJEyoLzX6wVJTyplQPCRL6CkV+oaGU8tX0CwQkCQJAso4yZ/k3QnmCwguCEgSAgIEgKCJNM3U3s8YN6/Xv+dj+9Nh3B4ek/0TdZMAbWyJppzv984Jn8DB3RrN5dfZNSShgxol3ROvuZ4GQ0WUIt0lq8/UkbDBNQ6neWxxshojLfxPeuJPWh3AwQUuJADNFT6FuawftVvZ3V3IId6ZlaD2VXRgAwXzHBIe6gYkO1S2Q5MkCmgVX8hMl+kFcNL9IewKVdAMFQrIPPt5yjFIFcrFFCihUk01GuqBJRuSdIN+AzrDxIPP58XP/v8k3If0OV6gp48AzrVzRmpr+P71wIXgFFAN3QDGxYBjZvO500o3f1rcniIHreeEiJ3INKZpr+bUMbtZ5qmu4eXt5ADU88Fjz9+RQ9hrZiAqGc985gCAqKeDWwz6h0Q9SgMM+oaEPXswiqjfm/jqWcvVjMZ/zkQNvBpqFNAPidchsmU9gjI5FTrcZhYbmG5hTfUPKDwMywvdobZgSoIbIiAIGkbEPevbqKmmh0IEgKqI2QTahgQ968RsAOV0v+iJSBICAgSAoKEgKrp/BhEQJAQECQEBAkBQUJAkDQMyOrbJ2iEHQgSAoKkbUDcxfrrPOfsQJAQECTNA+IuVhs7UCn9L9ceAbEJFdZpB6KhDkImmVsYJP0CYhNqKmp6u+5ANFRP71sYDbUQOKsBz0A0tK/Y+Yx5iKahvYTPZNi7sPAzL8BhDsP+r4wZX6HfxqGeyeFzIJOJyMVn0uJ3oBlb0Uo+9UxWAc0o6RyrdI4cA5pR0swwnSPrgOrZcEnYpnNEQGEuxGQezb8ICJL4t/FIjYAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAIPkDxTYGiE6mTWgAAAAASUVORK5CYII=">
+<style>
+:root{--g1:#3a7bd5;--g2:#1c2b5a;--ink:#fff;--soft:rgba(255,255,255,.74);--glass:rgba(255,255,255,.14);--edge:rgba(255,255,255,.22);
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body.sun{--g1:#ff9a3c;--g2:#c2410c}
+body.cloud{--g1:#7b8da6;--g2:#364257}
+body.rain{--g1:#4a6a8a;--g2:#1a2740}
+body.snow{--g1:#9fc3dc;--g2:#4a6a8a}
+body.storm{--g1:#5b4b8a;--g2:#1a1433}
+body.night{--g1:#1f3a6e;--g2:#080d1f}
+html{min-height:100%}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(165deg,var(--g1),var(--g2)) fixed;background-color:var(--g2);transition:background .6s}
+main{max-width:460px;margin:0 auto;padding:22px 18px 40px}
+.search{display:flex;gap:6px;background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:6px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+input{flex:1;min-width:0;font:inherit;font-size:17px;color:var(--ink);background:transparent;border:0;outline:0;padding:10px 14px}
+input::placeholder{color:var(--soft)}
+button{font:inherit;cursor:pointer}
+#go{border:0;border-radius:999px;background:#fff;color:#14223f;font-weight:600;padding:10px 20px}
+#loc{border:0;background:transparent;font-size:20px;padding:0 8px}
+.pills{display:flex;justify-content:center;margin-top:14px}
+.pills button{border:1px solid var(--edge);background:var(--glass);color:var(--soft);padding:6px 16px;font-size:15px}
+.pills button:first-child{border-radius:999px 0 0 999px}
+.pills button:last-child{border-radius:0 999px 999px 0;border-left:0}
+.pills button.on{background:#fff;color:#14223f;font-weight:600}
+#msg{margin-top:48px;text-align:center;color:var(--soft);line-height:1.5}
+#hero{text-align:center;margin-top:36px}
+#icon{font-size:72px;line-height:1}
+#city{margin-top:10px;font-size:20px;color:var(--soft)}
+#temp{font-size:112px;font-weight:200;line-height:1;letter-spacing:-.04em;margin-top:4px}
+#cond{font-size:22px;font-weight:500}
+#hl{margin-top:6px;color:var(--soft)}
+#hourly{display:flex;gap:10px;overflow-x:auto;margin-top:28px;padding-bottom:4px}
+.hr{flex:0 0 auto;min-width:62px;background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:12px 8px}
+.hr .i{font-size:24px;margin:6px 0}
+.hr .w{font-size:13px;color:var(--soft)}
+.hr .p{font-size:11px;color:var(--soft);margin-top:2px}
+#stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px;text-align:left}
+.stat{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:14px 16px}
+.stat .l{font-size:13px;color:var(--soft)}
+.stat .v{font-size:20px;font-weight:500;margin-top:4px}
+#days{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.tile{background:var(--glass);border:1px solid var(--edge);border-radius:20px;padding:16px 8px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.tile .d{font-weight:600}
+.tile .i{font-size:30px;margin:8px 0}
+.tile .t span{color:var(--soft)}
+.tile .c{font-size:12px;color:var(--soft);margin-top:4px}
+#foot{margin-top:22px;font-size:12px;color:var(--soft);line-height:1.5}
+@media (prefers-reduced-motion:no-preference){#hero{animation:rise .5s ease-out}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="search">
+    <input id="q" type="text" placeholder="Search a city" autocomplete="off" aria-label="City">
+    <button id="loc" title="Use my location" aria-label="Use my location">📍</button>
+    <button id="go">Go</button>
+  </div>
+  <div class="pills"><button id="uF" class="on">°F</button><button id="uC">°C</button></div>
+  <div id="msg">Search a city to see the weather there.</div>
+  <section id="hero" hidden>
+    <div id="icon"></div><div id="city"></div><div id="temp"></div><div id="cond"></div><div id="hl"></div>
+    <div id="hourly"></div><div id="stats"></div><div id="days"></div>
+    <div id="foot"></div>
+  </section>
+</main>
+<script>
+var unit="F",place=null,busy=false;
+var $=function(i){return document.getElementById(i)};
+var q=$("q"),msg=$("msg"),hero=$("hero"),go=$("go"),uF=$("uF"),uC=$("uC");
+try{q.value=localStorage.getItem("city")||"";if(localStorage.getItem("unit")==="C")unit="C"}catch(e){}
+function ui(){uF.className=unit==="F"?"on":"";uC.className=unit==="C"?"on":""}ui();
+function show(t){msg.textContent=t;msg.hidden=!t}
+var W={0:["Clear","sun"],1:["Mostly clear","sun"],2:["Partly cloudy","cloud"],3:["Overcast","cloud"],45:["Fog","cloud"],48:["Fog","cloud"],51:["Light drizzle","rain"],53:["Drizzle","rain"],55:["Heavy drizzle","rain"],56:["Freezing drizzle","rain"],57:["Freezing drizzle","rain"],61:["Light rain","rain"],63:["Rain","rain"],65:["Heavy rain","rain"],66:["Freezing rain","rain"],67:["Freezing rain","rain"],71:["Light snow","snow"],73:["Snow","snow"],75:["Heavy snow","snow"],77:["Snow grains","snow"],80:["Showers","rain"],81:["Showers","rain"],82:["Heavy showers","rain"],85:["Snow showers","snow"],86:["Snow showers","snow"],95:["Thunderstorm","storm"],96:["Thunderstorm, hail","storm"],99:["Thunderstorm, hail","storm"]};
+var EMO={sun:"☀️",cloud:"☁️",rain:"🌧️",snow:"❄️",storm:"⛈️"};
+function wc(c){return W[c]||["",""+"cloud"]}
+function icon(c,night){var k=wc(c)[1];if(night&&k==="sun")return"🌙";if(c===2)return night?"☁️":"⛅";return EMO[k]}
+function t12(s){var h=+s.slice(11,13),m=s.slice(14,16),a=h>=12?"PM":"AM";h=h%12||12;return h+":"+m+" "+a}
+function h12(s){var h=+s.slice(11,13),a=h>=12?"PM":"AM";h=h%12||12;return h+" "+a}
+function dir(d){return["N","NE","E","SE","S","SW","W","NW"][Math.round(d/45)%8]}
+function mk(p,c,t){var e=document.createElement("div");e.className=c;e.textContent=t;p.appendChild(e);return e}
+function r(v,s){return typeof v==="number"?Math.round(v)+s:"–"}
+async function find(city){
+  var g=await (await fetch("https://geocoding-api.open-meteo.com/v1/search?count=1&name="+encodeURIComponent(city))).json();
+  if(!g.results||!g.results.length)return null;
+  var p=g.results[0];
+  return{lat:p.latitude,lon:p.longitude,name:p.name+(p.admin1?", "+p.admin1:"")+(p.country?", "+p.country:"")};
+}
+async function render(){
+  if(!place||busy)return;
+  busy=true;go.disabled=true;show("Loading…");hero.hidden=true;
+  try{
+    var F=unit==="F";
+    var u="https://api.open-meteo.com/v1/forecast?latitude="+place.lat+"&longitude="+place.lon+
+     "&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m,is_day"+
+     "&hourly=temperature_2m,weather_code,precipitation_probability,is_day"+
+     "&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max,precipitation_probability_max"+
+     "&forecast_days=4&timezone=auto&temperature_unit="+(F?"fahrenheit":"celsius")+"&wind_speed_unit="+(F?"mph":"kmh");
+    var f=await (await fetch(u)).json();
+    if(!f.current)throw new Error("bad");
+    var c=f.current,night=c.is_day===0,cd=wc(c.weather_code);
+    document.body.className=night&&(cd[1]==="sun"||cd[1]==="cloud")?"night":cd[1];
+    $("icon").textContent=icon(c.weather_code,night);
+    $("city").textContent=place.name;
+    $("temp").textContent=Math.round(c.temperature_2m)+"°";
+    $("cond").textContent=cd[0];
+    $("hl").textContent="H "+r(f.daily.temperature_2m_max[0],"°")+"   L "+r(f.daily.temperature_2m_min[0],"°");
+    var hr=$("hourly");hr.textContent="";
+    var i0=0;for(var i=0;i<f.hourly.time.length;i++){if(f.hourly.time[i]>c.time){i0=i;break}}
+    for(var i=i0;i<i0+8&&i<f.hourly.time.length;i++){
+      var t=document.createElement("div");t.className="hr";
+      mk(t,"w",h12(f.hourly.time[i]));mk(t,"i",icon(f.hourly.weather_code[i],f.hourly.is_day[i]===0));
+      mk(t,"t",r(f.hourly.temperature_2m[i],"°"));
+      var pp=f.hourly.precipitation_probability[i];if(pp>0)mk(t,"p","💧"+pp+"%");
+      hr.appendChild(t);
+    }
+    var st=$("stats");st.textContent="";
+    [["Feels like",r(c.apparent_temperature,"°")],["Humidity",r(c.relative_humidity_2m,"%")],
+     ["Wind",r(c.wind_speed_10m," "+(F?"mph":"km/h"))+" "+dir(c.wind_direction_10m)],["UV index",r(f.daily.uv_index_max[0],"")],
+     ["Chance of rain",r(f.daily.precipitation_probability_max[0],"%")],["Sunrise / Sunset",t12(f.daily.sunrise[0])+" / "+t12(f.daily.sunset[0])]].forEach(function(p){
+      var s=document.createElement("div");s.className="stat";mk(s,"l",p[0]);mk(s,"v",p[1]);st.appendChild(s);
+    });
+    var d=$("days");d.textContent="";
+    for(var j=1;j<4&&j<f.daily.time.length;j++){
+      var t=document.createElement("div");t.className="tile";
+      mk(t,"d",new Date(f.daily.time[j]+"T12:00").toLocaleDateString(undefined,{weekday:"short"}));
+      mk(t,"i",icon(f.daily.weather_code[j],false));
+      var tt=mk(t,"t",r(f.daily.temperature_2m_max[j],"°")+" ");
+      var lo=document.createElement("span");lo.textContent=r(f.daily.temperature_2m_min[j],"°");tt.appendChild(lo);
+      mk(t,"c",wc(f.daily.weather_code[j])[0]);
+      mk(t,"c","Rain "+r(f.daily.precipitation_probability_max[j],"%"));
+      d.appendChild(t);
+    }
+    $("foot").textContent="Updated "+t12(c.time)+" local time. Weather data by Open-Meteo.com.";
+    hero.hidden=false;hero.style.animation="none";void hero.offsetWidth;hero.style.animation="";show("");
+  }catch(e){show("Couldn't load the weather. Check your connection and try again.")}
+  busy=false;go.disabled=false;
+}
+async function search(){
+  var city=q.value.trim();if(!city||busy)return;
+  show("Looking up "+city+"…");hero.hidden=true;
+  try{
+    place=await find(city);
+    if(!place){show("City not found. Check the spelling.");return}
+    try{localStorage.setItem("city",city)}catch(e){}
+    render();
+  }catch(e){show("Couldn't reach the weather service. Check your connection.")}
+}
+function pick(v){if(v===unit)return;unit=v;ui();try{localStorage.setItem("unit",v)}catch(e){}render()}
+go.onclick=search;
+q.onkeydown=function(e){if(e.key==="Enter")search()};
+uF.onclick=function(){pick("F")};uC.onclick=function(){pick("C")};
+$("loc").onclick=function(){
+  if(!navigator.geolocation){show("Location isn't available on this device.");return}
+  show("Finding your location…");
+  navigator.geolocation.getCurrentPosition(function(p){
+    place={lat:p.coords.latitude,lon:p.coords.longitude,name:"Your location"};render();
+  },function(){show("Couldn't get your location. Allow location access or search a city.")});
+};
+if(q.value)search();
+</script>
+</body>
+</html>
